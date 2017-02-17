@@ -1,6 +1,6 @@
 Global Arrays is used in several large applications within the following subject areas:
 
-## Quantum Chemistry:
+### Quantum Chemistry:
 NWChem(Offsite link) (˜1M code lines)
 GAMESS-UK(Offsite link)
 Columbus(Offsite link)
@@ -19,5 +19,5 @@ Pagoda(Offsite link)
 ### Astrophysics
 Chimera
 
-## Bioinformatics
+### Bioinformatics
 ScalaBLAST(Offsite link)
