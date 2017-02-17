@@ -1,6 +1,6 @@
 ## Downloading GA
 
-git clone https://github.com/GlobalArrays/ga
+    git clone https://github.com/GlobalArrays/ga
 
 Please refer to release pages for specific branches
 
