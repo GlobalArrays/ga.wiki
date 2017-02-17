@@ -1,6 +1,6 @@
 We recommend using MPI-Progress Ranks (PR) port in GA for compilation and evaluation on NERSC Cori KNL system. 
 
-## Compiling GA on NERSC Cori
+## Compiling GA 
 
     cd ga
     mkdir build
@@ -9,6 +9,10 @@ We recommend using MPI-Progress Ranks (PR) port in GA for compilation and evalua
 
 ## Suggested Performance Optimizations
 
-Disabling the following environment variable establishes connections statically.
+Establish connections statically
 
     export MPICH_GNI_DYNAMIC_CONN=disabled
+
+Increase eager threshold size for better performance of strided communication
+
+    export MPICH_GNI_MAX_EAGER_MSG_SIZE=131072
