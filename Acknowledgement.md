@@ -1,0 +1,1 @@
+We would like to acknowledge **Exascale Computing Project (ECP)** for Supporting Global Arrays. 
