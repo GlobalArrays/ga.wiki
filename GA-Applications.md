@@ -1,30 +1,32 @@
 Global Arrays is used in several large applications within the following subject areas:
 
 ### Quantum Chemistry:
-NWChem(Offsite link) (˜1M code lines)
+NWChem
 
-GAMESS-UK(Offsite link)
+GAMESS
 
-Columbus(Offsite link)
+GAMESS-UK
 
-Molpro(Offsite link)
+Columbus
 
-Molcas(Offsite link)
+Molpro
+
+Molcas
 
 molecular dynamics (module of NWChem)
 
 ### Computational Fluid Dynamics:
-NWPhys/Grid(Offsite link) adaptive mesh refinement package
+NWPhys/Grid adaptive mesh refinement package
 
-Te2thys(Offsite link)
+Te2thys
 
-STOMP(Offsite link)
+STOMP
 
 ### Atmospheric Sciences
-Pagoda(Offsite link)
+Pagoda
 
 ### Astrophysics
 Chimera
 
 ### Bioinformatics
-ScalaBLAST(Offsite link)
+ScalaBLAST
