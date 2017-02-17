@@ -1,6 +1,6 @@
-We recommend using MPI-Progress Ranks (PR) port for compilation and evaluation on NERSC Cori KNL
+We recommend using MPI-Progress Ranks (PR) port in GA for compilation and evaluation on NERSC Cori KNL system. 
 
-## Compiling GA
+## Compiling GA on NERSC Cori
 
     cd ga
     mkdir build
