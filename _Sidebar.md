@@ -7,5 +7,6 @@ Compiling GA
 *  [InfiniBand](https://github.com/GlobalArrays/ga/wiki/GA-on-InfiniBand-Systems)
 *  [OLCF Titan](https://github.com/GlobalArrays/ga/wiki/GA-on-OLCF-Titan-System)
 *  [ALCF Mira](https://github.com/GlobalArrays/ga/wiki/GA-on-ALCF-Mira-System)
+*  [NERSC Cori (Intel KNL)](https://github.com/GlobalArrays/ga/wiki/GA-on-NERSC-Cori-KNL-System)
 
 [Running GA Programs](https://github.com/GlobalArrays/ga/wiki/Running-GA-and-ComEx-Test-Programs)
