@@ -3,7 +3,7 @@
 Compiling GA
 
 *  [Linux/MacOS Desktops](https://github.com/GlobalArrays/ga/wiki/GA-on-Linux-or-MacOS-Desktops)
-*  [Windows Desktops](https://github.com/GlobalArrays/ga/wiki/GA-on-Linux-or-MacOS-Desktops)
+*  [Windows Desktops](https://github.com/GlobalArrays/ga/wiki/GA-on-Windows)
 *  [InfiniBand Systems](https://github.com/GlobalArrays/ga/wiki/GA-on-InfiniBand-Systems)
 *  [OLCF Titan](https://github.com/GlobalArrays/ga/wiki/GA-on-OLCF-Titan-System)
 *  [ALCF Mira](https://github.com/GlobalArrays/ga/wiki/GA-on-ALCF-Mira-System)
