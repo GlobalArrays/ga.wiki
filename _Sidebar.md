@@ -13,3 +13,5 @@ Compiling GA
 [Running GA Programs](https://github.com/GlobalArrays/ga/wiki/Running-GA-and-ComEx-Test-Programs)
 
 [GA Applications](https://github.com/GlobalArrays/ga/wiki/GA-Applications)
+
+[Acknowledgement](https://github.com/GlobalArrays/ga/wiki/Acknowledgement)
