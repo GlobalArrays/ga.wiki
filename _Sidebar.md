@@ -1,4 +1,4 @@
-Getting Started
+[Getting Started](https://github.com/GlobalArrays/ga/wiki/Getting-Started)
 
 GA Compilation
 
