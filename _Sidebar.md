@@ -11,3 +11,5 @@ Compiling GA
 *  [NERSC Franklin](https://github.com/GlobalArrays/ga/wiki/NERSC-Franklin-System)
 
 [Running GA Programs](https://github.com/GlobalArrays/ga/wiki/Running-GA-and-ComEx-Test-Programs)
+
+[GA Applications](https://github.com/GlobalArrays/ga/wiki/GA-Applications)
