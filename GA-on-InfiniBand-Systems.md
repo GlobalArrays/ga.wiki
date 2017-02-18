@@ -1,4 +1,4 @@
-We recommend using InfiniBand native port in GA for compilation and evaluation on systems with InfiniBand interconect. 
+We recommend using InfiniBand native port in GA for compilation and evaluation on systems with InfiniBand interconnect. 
 
 ## Compiling GA 
 
