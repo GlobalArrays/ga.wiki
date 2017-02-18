@@ -6,5 +6,5 @@
 
 ## Running the programs (default uses 4 processes)
 
-   cd build
-   make check
+    cd build
+    make check
