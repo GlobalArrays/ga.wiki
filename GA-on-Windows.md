@@ -25,19 +25,19 @@ The CMake build supports the following options
   * DEBUG Compiled with internal debugger information
 * CMAKE_VERBOSE_MAKEFILE:STRING Specify whether extensive output is produced during make. This is useful for debugging
 
-Many of the options above are standard CMake parameters and more information about them can be found in the CMake documentation. A typical invocation on Windows inside a Visual Studios command prompt looks like
+Many of the options above are standard CMake parameters and more information about them can be found in the CMake documentation. A typical invocation of a CMake build inside a Windows Visual Studios command prompt looks like
 
- set CFLAGS="/D _ITERATOR_DEBUG_LEVEL=0"
- set CXXFLAGS="/D _ITERATOR_DEBUG_LEVEL=0"
- cmake -Wdev --debug-trycompile ^
-   -G "Visual Studio 10 2010 Win64" ^
-   -D ENABLE_BLAS:BOOL=No ^
-   -D ENABLE_FORTRAN:BOOL=No ^
-   -D ENABLE_CXX:BOOL=Yes ^
-   -D GA_RUNTIME:STRING=MPI_TS ^
-   -D CMAKE_INSTALL_PREFIX:PATH="/my/GA/install/path" ^
-   ..
- cmake --build . --config Release
- cmake --build . --config Release --target install
+    set CFLAGS="/D _ITERATOR_DEBUG_LEVEL=0"
+    set CXXFLAGS="/D _ITERATOR_DEBUG_LEVEL=0"
+    cmake -Wdev --debug-trycompile ^
+       -G "Visual Studio 10 2010 Win64" ^
+       -D ENABLE_BLAS:BOOL=No ^
+       -D ENABLE_FORTRAN:BOOL=No ^
+       -D ENABLE_CXX:BOOL=Yes ^
+       -D GA_RUNTIME:STRING=MPI_TS ^
+       -D CMAKE_INSTALL_PREFIX:PATH="/my/GA/install/path" ^
+       ..
+    cmake --build . --config Release
+    cmake --build . --config Release --target install
 
 
