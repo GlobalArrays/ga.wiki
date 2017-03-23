@@ -35,7 +35,7 @@ Many of the options above are standard CMake parameters and more information abo
        -D ENABLE_FORTRAN:BOOL=No ^
        -D ENABLE_CXX:BOOL=Yes ^
        -D GA_RUNTIME:STRING=MPI_TS ^
-       -D CMAKE_INSTALL_PREFIX:PATH="/my/GA/install/path" ^
+       -D CMAKE_INSTALL_PREFIX:PATH="\my\GA\install\path" ^
        ..
     cmake --build . --config Release
     cmake --build . --config Release --target install
