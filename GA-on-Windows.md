@@ -1,4 +1,8 @@
-A CMake build system was recently added to GA that allows users to compile GA on Windows platforms. The build system is still fairly new and was added to specifically target Windows platforms, so not all features may be covered. Please contact the GA development team if you run into difficulties. The CMake build only supports the MPI-based runtimes so GA can only be built using MPI two-sided, MPI progress ranks, MPI thread multiple, MPI progress threads and MPI-3 (MPI RMA) runtimes. Some of these runtimes may work better than others depending on the level of support for MPI-2 and MPI-3 features within Windows MPI. The CMake build requires CMake Version 2.8.8 or greater.
+We have added a CMake build system that allows GA compilation on Windows platforms. 
+
+The build system is still fairly new and was added to specifically target Windows platforms, so not all features may be covered. 
+
+The CMake build only supports the MPI-based runtimes so GA can only be built using MPI two-sided, MPI progress ranks, MPI thread multiple, MPI progress threads and MPI-3 (MPI RMA) runtimes. We recommend using MPI two-sided/MPI progress ranks based approach. The CMake build requires CMake Version 2.8.8 or greater.
 
 The CMake build supports the following options
 
